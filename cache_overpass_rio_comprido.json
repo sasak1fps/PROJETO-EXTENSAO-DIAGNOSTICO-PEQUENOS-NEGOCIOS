@@ -1,0 +1,1992 @@
+[
+  {
+    "type": "node",
+    "id": 696653841,
+    "lat": -22.918462,
+    "lon": -43.2172861,
+    "tags": {
+      "amenity": "restaurant",
+      "name": "Conversa Fora"
+    }
+  },
+  {
+    "type": "node",
+    "id": 696654303,
+    "lat": -22.9175629,
+    "lon": -43.2187036,
+    "tags": {
+      "amenity": "restaurant",
+      "name": "Caçador"
+    }
+  },
+  {
+    "type": "node",
+    "id": 696654305,
+    "lat": -22.9152507,
+    "lon": -43.2205085,
+    "tags": {
+      "addr:street": "Rua Mariz e Barros, 653",
+      "amenity": "fast_food",
+      "brand": "Subway",
+      "brand:wikidata": "Q244457",
+      "brand:wikipedia": "en:Subway (restaurant)",
+      "cuisine": "sandwich",
+      "delivery": "no",
+      "drive_through": "no",
+      "name": "Subway",
+      "outdoor_seating": "no",
+      "takeaway": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 815701432,
+    "lat": -22.9246776,
+    "lon": -43.2263949,
+    "tags": {
+      "brand": "Lojas Americanas",
+      "brand:wikidata": "Q3064093",
+      "name": "Americanas Express",
+      "shop": "department_store"
+    }
+  },
+  {
+    "type": "node",
+    "id": 815701434,
+    "lat": -22.9251618,
+    "lon": -43.2262876,
+    "tags": {
+      "addr:housenumber": "143",
+      "addr:street": "Rua Conde de Bonfim",
+      "addr:suburb": "Tijuca",
+      "amenity": "hospital",
+      "healthcare": "hospital",
+      "name": "Pronto Socorro da Tijuca - Tijucor"
+    }
+  },
+  {
+    "type": "node",
+    "id": 816194744,
+    "lat": -22.919674,
+    "lon": -43.225592,
+    "tags": {
+      "amenity": "bar",
+      "name": "Choperia Siroco"
+    }
+  },
+  {
+    "type": "node",
+    "id": 816194790,
+    "lat": -22.9166361,
+    "lon": -43.2220554,
+    "tags": {
+      "amenity": "restaurant",
+      "name": "Brasa Gourmet",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 816194805,
+    "lat": -22.917154,
+    "lon": -43.22365,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "1050",
+      "addr:street": "Rua Mariz e Barros",
+      "amenity": "restaurant",
+      "name": "Toca da Traíra",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 816207454,
+    "lat": -22.9197827,
+    "lon": -43.2181355,
+    "tags": {
+      "amenity": "bar",
+      "name": "Sindicato do Chopp"
+    }
+  },
+  {
+    "type": "node",
+    "id": 816207455,
+    "lat": -22.9207907,
+    "lon": -43.2169553,
+    "tags": {
+      "name": "Grão de Minas",
+      "shop": "convenience"
+    }
+  },
+  {
+    "type": "node",
+    "id": 816207485,
+    "lat": -22.9233006,
+    "lon": -43.2225558,
+    "tags": {
+      "addr:housenumber": "41 Lj A",
+      "addr:postcode": "20530-002",
+      "addr:street": "Rua Conde de Bonfim",
+      "amenity": "restaurant",
+      "cuisine": "pizza;cake",
+      "name": "Ravelle",
+      "opening_hours": "Mo-Su 08:00-00:00",
+      "phone": "+55 21 2567 4242",
+      "website": "https://www.ravelle.com.br/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 816207487,
+    "lat": -22.9201668,
+    "lon": -43.2216714,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:postcode": "20270232",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Tijuca",
+      "amenity": "restaurant",
+      "delivery": "yes",
+      "name": "Camaleão Bistrô",
+      "outdoor_seating": "no",
+      "smoking": "outside",
+      "takeaway": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 816213021,
+    "lat": -22.9199733,
+    "lon": -43.2222855,
+    "tags": {
+      "addr:housenumber": "126",
+      "addr:postcode": "20550000",
+      "addr:street": "Avenida Heitor Beltrão",
+      "amenity": "restaurant",
+      "cuisine": "italian_pizza;italian",
+      "name": "Fiorino Ristorante",
+      "opening_hours": "Mo-Th 18:00-00:00; Fr-Sa 18:00-00:30; Su 12:00-23:00",
+      "phone": "+55 21 2567-3386",
+      "website": "http://www.ristorantefiorino.com.br"
+    }
+  },
+  {
+    "type": "node",
+    "id": 817602957,
+    "lat": -22.9175796,
+    "lon": -43.2245323,
+    "tags": {
+      "amenity": "fast_food",
+      "brand": "China in Box",
+      "brand:wikidata": "Q18463999",
+      "cuisine": "chinese",
+      "name": "China in Box",
+      "takeaway": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 817648580,
+    "lat": -22.9145743,
+    "lon": -43.2192218,
+    "tags": {
+      "amenity": "fast_food",
+      "brand": "McDonald's",
+      "brand:wikidata": "Q38076",
+      "brand:wikipedia": "en:McDonald's",
+      "cuisine": "burger",
+      "name": "McDonald's",
+      "takeaway": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 819284884,
+    "lat": -22.9238127,
+    "lon": -43.2089602,
+    "tags": {
+      "name": "Extra",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 819284885,
+    "lat": -22.9248909,
+    "lon": -43.2098041,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "3",
+      "addr:street": "Rua do Bispo",
+      "addr:suburb": "Rio Comprido",
+      "amenity": "dentist",
+      "healthcare": "dentist",
+      "healthcare:speciality": "orthodontics",
+      "name": "Diga X"
+    }
+  },
+  {
+    "type": "node",
+    "id": 819284886,
+    "lat": -22.9250651,
+    "lon": -43.2084922,
+    "tags": {
+      "amenity": "hospital",
+      "healthcare": "hospital",
+      "name": "Hospital do Amparo Feminino"
+    }
+  },
+  {
+    "type": "node",
+    "id": 819284891,
+    "lat": -22.9250157,
+    "lon": -43.2090286,
+    "tags": {
+      "addr:suburb": "Rio Comprido",
+      "amenity": "clinic",
+      "email": "hmsnetto@rio.rj.gov.br",
+      "healthcare": "clinic",
+      "name": "Centro Municipal de Saúde Salles Netto",
+      "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-12:00",
+      "phone": "+55 32510686",
+      "source": "data.rio",
+      "start_date": "2014-04-23"
+    }
+  },
+  {
+    "type": "node",
+    "id": 819646462,
+    "lat": -22.9135854,
+    "lon": -43.2155509,
+    "tags": {
+      "amenity": "bar",
+      "name": "Petit Paulette"
+    }
+  },
+  {
+    "type": "node",
+    "id": 819646484,
+    "lat": -22.9167378,
+    "lon": -43.2181505,
+    "tags": {
+      "amenity": "restaurant",
+      "name": "Parmê",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 819646523,
+    "lat": -22.9133383,
+    "lon": -43.2132904,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "60",
+      "addr:postcode": "20270-133",
+      "addr:street": "Rua do Matoso",
+      "addr:suburb": "Praça da Bandeira",
+      "name": "Supermercados Mundial",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 819646531,
+    "lat": -22.9143827,
+    "lon": -43.2158294,
+    "tags": {
+      "amenity": "restaurant",
+      "name": "Associação Cultural Chinesa do Rio de Janeiro"
+    }
+  },
+  {
+    "type": "node",
+    "id": 819646605,
+    "lat": -22.915038,
+    "lon": -43.2124047,
+    "tags": {
+      "amenity": "pharmacy",
+      "healthcare": "pharmacy",
+      "name": "Farmavita"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1752004533,
+    "lat": -22.9137065,
+    "lon": -43.2184325,
+    "tags": {
+      "amenity": "dentist",
+      "name": "Apelbaum Odontologia Integrada"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1752013778,
+    "lat": -22.9194661,
+    "lon": -43.2139261,
+    "tags": {
+      "name": "Sindicato dos Fumageiros",
+      "office": "union"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1977835680,
+    "lat": -22.9182443,
+    "lon": -43.2247548,
+    "tags": {
+      "addr:housenumber": "4 Loja 2",
+      "addr:street": "Rua Almirante Cochrane",
+      "name": "Cicle Copa Sul",
+      "opening_hours": "Mo-Fr 09:00-18:30; Sa 09:00-13:30",
+      "phone": "+55 21 2234 8155",
+      "shop": "bicycle",
+      "website": "https://www.angelfire.com/bc2/copasul/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2283633572,
+    "lat": -22.9156352,
+    "lon": -43.2196302,
+    "tags": {
+      "amenity": "restaurant",
+      "cuisine": "regional",
+      "name": "Restaurante do Chico"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2508974490,
+    "lat": -22.9161534,
+    "lon": -43.2221623,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "856",
+      "addr:street": "Rua Mariz e Barros",
+      "addr:suburb": "Tijuca",
+      "atm": "yes",
+      "name": "Casafruti",
+      "shop": "supermarket",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2524455558,
+    "lat": -22.9155989,
+    "lon": -43.207902,
+    "tags": {
+      "amenity": "pharmacy",
+      "dispensing": "yes",
+      "healthcare": "pharmacy",
+      "name": "Drogaria Cristal"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2524487694,
+    "lat": -22.918981,
+    "lon": -43.209731,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "299 Loja E",
+      "addr:street": "Avenida Paulo de Frontin",
+      "name": "Bicicletaria AVC",
+      "phone": "+55 21 2293 5143",
+      "shop": "bicycle",
+      "source": "survey"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2524536905,
+    "lat": -22.9213814,
+    "lon": -43.2089235,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "156 Loja A",
+      "addr:street": "Rua Aristides Lobo",
+      "name": "BôscoBike",
+      "phone": "+55 21 98115 4468",
+      "shop": "bicycle",
+      "source": "survey",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3159865020,
+    "lat": -22.9137132,
+    "lon": -43.2101753,
+    "tags": {
+      "amenity": "pub",
+      "name": "Choperia Bandeira",
+      "source": "survey"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3634794005,
+    "lat": -22.9156349,
+    "lon": -43.2214749,
+    "tags": {
+      "amenity": "fast_food",
+      "brand": "Burger King",
+      "brand:wikidata": "Q177054",
+      "brand:wikipedia": "en:Burger King",
+      "cuisine": "burger",
+      "name": "Burger King",
+      "takeaway": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3634794006,
+    "lat": -22.9157485,
+    "lon": -43.2216305,
+    "tags": {
+      "addr:housenumber": "824 - Loja E",
+      "addr:postcode": "20270-002",
+      "addr:street": "Rua Mariz e Barros",
+      "amenity": "cafe",
+      "name": "Cheirin Bão",
+      "opening_hours": "Mo-Sa 08:00-19:00; Su 08:30-16:00",
+      "website": "https://cheirinbao.com.br/",
+      "website:menu": "https://cheirinbao.com.br/cardapio/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3702616025,
+    "lat": -22.924869,
+    "lon": -43.22554,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "120",
+      "addr:postcode": "20520-053",
+      "addr:street": "Rua Conde de Bonfim",
+      "amenity": "bank",
+      "atm": "yes",
+      "brand": "Caixa Econômica Federal",
+      "brand:wikidata": "Q835283",
+      "name": "Caixa Econômica Federal",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3803979344,
+    "lat": -22.9189027,
+    "lon": -43.2139865,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "11",
+      "addr:postcode": "20260200",
+      "addr:street": "Rua Almirante Gavião",
+      "addr:suburb": "Tijuca",
+      "name": "Ágil Copiadoras Rio",
+      "note": "Loja B: Gráfica Rápida, Papelaria, Informática, Recarga de Cartucho de Tinta, Outsourcing de Impressão, Lan House",
+      "opening_hours": "08:00-19:00",
+      "operator": "Hábil Comunicação Gráfica e Digital Ltda ME",
+      "phone": "+55 21 31970828",
+      "shop": "stationery",
+      "website": "http://www.facebook.com.br/agilcopiadoras.rio"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3996628257,
+    "lat": -22.923977,
+    "lon": -43.2230136,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "16",
+      "addr:postcode": "20261130",
+      "addr:street": "Rua Valparaíso",
+      "addr:suburb": "Tijuca",
+      "amenity": "bar",
+      "internet_access": "wlan",
+      "internet_access:fee": "no",
+      "name": "Cantinho Valparaíso",
+      "opening_hours": "Mo-Sa 08:00-24:00, Su 11:00-24:00",
+      "phone": "+55 21 2567 8906"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3997593916,
+    "lat": -22.924452,
+    "lon": -43.2238893,
+    "tags": {
+      "amenity": "bar",
+      "name": "Bar Praia de Nazaré"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4453544993,
+    "lat": -22.9144534,
+    "lon": -43.2189587,
+    "tags": {
+      "amenity": "fast_food",
+      "brand": "Habib's",
+      "brand:wikidata": "Q2504930",
+      "brand:wikipedia": "en:Habib's",
+      "cuisine": "middle_eastern",
+      "name": "Habib's",
+      "name:pt": "Habib's",
+      "takeaway": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4453591589,
+    "lat": -22.9153415,
+    "lon": -43.2206567,
+    "tags": {
+      "name": "Rede Economia",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4571030989,
+    "lat": -22.9226096,
+    "lon": -43.2223468,
+    "tags": {
+      "addr:street": "Rua Conde de Bonfim",
+      "name": "Confeitaria Rita de Cássia",
+      "shop": "bakery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4584726405,
+    "lat": -22.9219163,
+    "lon": -43.2216965,
+    "tags": {
+      "addr:housenumber": "305",
+      "addr:postcode": "20520-051",
+      "addr:street": "Rua Conde de Bonfim",
+      "amenity": "fast_food",
+      "brand": "Subway",
+      "brand:wikidata": "Q244457",
+      "cuisine": "sandwich",
+      "name": "Subway",
+      "opening_hours": "Mo-Su 08:00-23:00",
+      "phone": "+55 21 2204 1753",
+      "takeaway": "yes",
+      "website": "https://www.subway.com/pt-br"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4645395690,
+    "lat": -22.9156294,
+    "lon": -43.2212784,
+    "tags": {
+      "amenity": "bar",
+      "name": "Bar do Maradona",
+      "name:pt": "Bar do Maradona"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4645533091,
+    "lat": -22.9181001,
+    "lon": -43.2245499,
+    "tags": {
+      "amenity": "bar",
+      "name": "Bar do Cabeça",
+      "name:pt": "Bar do Cabeça"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4645618189,
+    "lat": -22.9149396,
+    "lon": -43.2201244,
+    "tags": {
+      "amenity": "bar",
+      "name": "Barros Pena",
+      "name:pt": "Barros Pena"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4645618190,
+    "lat": -22.9150789,
+    "lon": -43.2200561,
+    "tags": {
+      "amenity": "restaurant",
+      "name": "Restaurante Salete",
+      "name:pt": "Restaurante Salete"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4898352886,
+    "lat": -22.9208512,
+    "lon": -43.2186913,
+    "tags": {
+      "addr:suburb": "Tijuca",
+      "amenity": "pharmacy",
+      "brand": "Droga Raia",
+      "brand:wikidata": "Q10357101",
+      "check_date": "2025-02-16",
+      "healthcare": "pharmacy",
+      "name": "Droga Raia",
+      "opening_hours": "24/7"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4898352892,
+    "lat": -22.9206114,
+    "lon": -43.2175498,
+    "tags": {
+      "amenity": "restaurant",
+      "cuisine": "barbecue",
+      "name": "Columbia Na Brasa"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5481479522,
+    "lat": -22.9133558,
+    "lon": -43.2150305,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "358",
+      "addr:postcode": "20270006",
+      "addr:street": "Rua Barão de Iguatemi",
+      "addr:suburb": "Praça da Bandeira",
+      "amenity": "pub",
+      "bebidas": "cerveja de garrafa;cachaça,chope",
+      "cuisine": "petiscos;refeição",
+      "diet:vegan": "yes",
+      "drink": "yes",
+      "name": "NOO",
+      "opening_hours": "We-Sa 12:00-23:00; Su 09:00-19:00",
+      "smoking": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5637970021,
+    "lat": -22.9223007,
+    "lon": -43.2207011,
+    "tags": {
+      "addr:housenumber": "22",
+      "addr:street": "Rua Delgado de Carvalho",
+      "addr:suburb": "Tijuca",
+      "amenity": "hospital",
+      "healthcare": "hospital",
+      "name": "Hospital Assim Medical Tijuca",
+      "opening_hours": "24/7"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5743793079,
+    "lat": -22.9283625,
+    "lon": -43.2085001,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "416",
+      "addr:postcode": "20261-232",
+      "addr:street": "Rua Santa Alexandrina",
+      "addr:suburb": "Rio Comprido",
+      "name": "Instituto Nacional de Metrologia (INMETRO)",
+      "office": "government"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6166994385,
+    "lat": -22.9129973,
+    "lon": -43.2144628,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "288",
+      "addr:postcode": "20270060",
+      "addr:street": "Rua Barão de Iguatemi",
+      "addr:suburb": "Praça da Bandeira",
+      "amenity": "restaurant",
+      "cuisine": "ramen;chinese",
+      "drink": "beer",
+      "name": "Lamen Hood Tijuca",
+      "opening_hours": "Mo-Sa 18:00-23:00",
+      "smoking": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6385517806,
+    "lat": -22.9129335,
+    "lon": -43.2141116,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "245",
+      "addr:postcode": "20270060",
+      "addr:street": "Rua Barão de Iguatemi",
+      "addr:suburb": "Praça da Bandeira",
+      "amenity": "restaurant",
+      "cuisine": "regional",
+      "name": "Aconchego Carioca",
+      "opening_hours": "Tu-Sa 12:00-23:00; Mo off; Su 12:00-17:00",
+      "phone": "+55 21 2273 1035",
+      "takeaway": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6385553523,
+    "lat": -22.913182,
+    "lon": -43.2147962,
+    "tags": {
+      "amenity": "pub",
+      "name": "Bandeira F. C."
+    }
+  },
+  {
+    "type": "node",
+    "id": 7123541585,
+    "lat": -22.915775,
+    "lon": -43.2118466,
+    "tags": {
+      "amenity": "fuel",
+      "brand": "BR",
+      "brand:wikidata": "Q4836468",
+      "name": "Petrobras"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7123541686,
+    "lat": -22.9131661,
+    "lon": -43.2129892,
+    "tags": {
+      "amenity": "bar",
+      "name": "Montecarlo"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7573404545,
+    "lat": -22.9236798,
+    "lon": -43.21296,
+    "tags": {
+      "addr:suburb": "Rio Comprido",
+      "amenity": "clinic",
+      "email": "clinicadafamiliaestaciodesa@gmail.com",
+      "healthcare": "clinic",
+      "name": "Clínica da Família Estacio de Sa",
+      "opening_hours": "Mo-Fr 08:00-17:00; Sa 08:00-12:00",
+      "phone": "+55 3259-1135",
+      "source": "data.rio",
+      "start_date": "2000-10-16"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7573404546,
+    "lat": -22.9144085,
+    "lon": -43.2130659,
+    "tags": {
+      "addr:suburb": "Praça da Bandeira",
+      "amenity": "clinic",
+      "email": "gerencia.hpellegrino@gmail.com",
+      "healthcare": "clinic",
+      "name": "Centro Municipal de Saúde Helio Pellegrino",
+      "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-12:00",
+      "phone": "+55 25029546",
+      "source": "data.rio",
+      "start_date": "2014-04-28"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7573404549,
+    "lat": -22.9144602,
+    "lon": -43.2130449,
+    "tags": {
+      "addr:suburb": "Praça da Bandeira",
+      "amenity": "clinic",
+      "email": "pamhpellegrino@rio.rj.gov.br",
+      "healthcare": "clinic",
+      "name": "Policlinica Helio Pellegrino",
+      "opening_hours": "Mo-Fr 08:00-17:00; Sa 08:00-12:00",
+      "phone": "+55 20886020",
+      "source": "data.rio",
+      "start_date": "1931-01-10"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7762868795,
+    "lat": -22.9261312,
+    "lon": -43.2103529,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "568f",
+      "addr:postcode": "20261-063",
+      "addr:street": "Avenida Paulo de Frontin",
+      "addr:suburb": "Rio Comprido",
+      "name": "Instituto Superior De Ciências Religiosas da Arquidiocese do Rio de Janeiro",
+      "office": "educational_institution"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7855312031,
+    "lat": -22.9190182,
+    "lon": -43.2090299,
+    "tags": {
+      "addr:city": "Rio de janeiro",
+      "addr:housenumber": "333",
+      "addr:street": "Av. Paulo de Frontin",
+      "contact:instagram": "https://www.instagram.com/polomakeroficina/",
+      "contact:phone": "+55 21 999637969",
+      "contact:website": "https://www.polomaker.com.br/",
+      "name": "Polo Maker Oficina Compartilhada",
+      "office": "coworking",
+      "opening_hours": "Mo-Sa 10:00-22:00",
+      "start_date": "2018-10-19"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8939783200,
+    "lat": -22.922509,
+    "lon": -43.222222,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "10 loja N",
+      "addr:postcode": "20520-053",
+      "addr:street": "Rua Conde de Bonfim",
+      "addr:suburb": "Tijuca",
+      "amenity": "restaurant",
+      "cuisine": "churrasco;portuguese",
+      "name": "Império do Espeto Tijuca",
+      "phone": "+55 21 3258 3298",
+      "website": "https://imperiodoespeto.com/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9900746794,
+    "lat": -22.9232699,
+    "lon": -43.2088245,
+    "tags": {
+      "amenity": "cafe",
+      "name": "Padaria Vera Cruz"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9900746795,
+    "lat": -22.9233267,
+    "lon": -43.2084256,
+    "tags": {
+      "amenity": "restaurant",
+      "name": "Livorno (casa de massas)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9900746796,
+    "lat": -22.9233511,
+    "lon": -43.2082942,
+    "tags": {
+      "name": "Rede SuprePets",
+      "shop": "pet"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9900746798,
+    "lat": -22.9235205,
+    "lon": -43.2085864,
+    "tags": {
+      "healthcare": "laboratory",
+      "name": "Laboratório Brosten"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10632590323,
+    "lat": -22.913016,
+    "lon": -43.2145088,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "292",
+      "addr:postcode": "20270060",
+      "addr:street": "Rua Barão de Iguatemi",
+      "addr:suburb": "Praça da Bandeira",
+      "air_conditioning": "yes",
+      "amenity": "restaurant",
+      "brand": "Mana Poke",
+      "brand:wikidata": "Q140672679",
+      "brewery": "various;yes",
+      "cuisine": "poke",
+      "name": "Mana Poke",
+      "opening_hours": "11:30-22:00; Th 12:30-22:00; Fr 12:30-23:00; Sa 11:30-23:00",
+      "phone": "+55 22 2137-4826"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10799533753,
+    "lat": -22.9186111,
+    "lon": -43.218582,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Tijuca",
+      "name": "Miguez Imobiliária",
+      "office": "estate_agent"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10799533758,
+    "lat": -22.9186577,
+    "lon": -43.2179697,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Tijuca",
+      "amenity": "pharmacy",
+      "healthcare": "pharmacy",
+      "name": "Drogaria Cristal"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10799533763,
+    "lat": -22.9186693,
+    "lon": -43.2186561,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Tijuca",
+      "amenity": "restaurant",
+      "cuisine": "pizza",
+      "name": "Mister Pizza"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10799533764,
+    "lat": -22.9186919,
+    "lon": -43.2187135,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Tijuca",
+      "brand": "Crefisa",
+      "brand:wikidata": "Q10261396",
+      "name": "Crefisa",
+      "shop": "money_lender"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10799533765,
+    "lat": -22.9186816,
+    "lon": -43.2180525,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Tijuca",
+      "name": "Apena Calçados",
+      "shop": "shoes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10799533766,
+    "lat": -22.9187099,
+    "lon": -43.2181488,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Tijuca",
+      "amenity": "restaurant",
+      "cuisine": "pizza",
+      "name": "Pizza na Praça"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10799533767,
+    "lat": -22.9184607,
+    "lon": -43.2174478,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Tijuca",
+      "name": "Nova Época Imobiliária",
+      "office": "estate_agent"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10799533768,
+    "lat": -22.9184928,
+    "lon": -43.2175318,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Tijuca",
+      "name": "Magu Gifts e Papelaria",
+      "shop": "stationery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10799533773,
+    "lat": -22.9180869,
+    "lon": -43.2172428,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Tijuca",
+      "brand": "Kopenhagen",
+      "brand:wikidata": "Q10314624",
+      "name": "Kopenhagen",
+      "shop": "chocolate"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10799533774,
+    "lat": -22.9198235,
+    "lon": -43.2176661,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Afonso Pena",
+      "addr:suburb": "Tijuca",
+      "brand": "Cacau Show",
+      "brand:wikidata": "Q9671713",
+      "name": "Cacau Show",
+      "shop": "chocolate"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10799533775,
+    "lat": -22.919882,
+    "lon": -43.2176333,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Afonso Pena",
+      "addr:suburb": "Tijuca",
+      "name": "Empório Mineiro Cheirin Bão",
+      "shop": "deli"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12294156035,
+    "lat": -22.9140071,
+    "lon": -43.216727,
+    "tags": {
+      "name": "Instituto Superior De Educação Do Rio De Janeiro",
+      "office": "educational_institution"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12294156037,
+    "lat": -22.9155669,
+    "lon": -43.2144527,
+    "tags": {
+      "denomination": "roman_catholic",
+      "name": "Santuário Da Medalha Milagrosa",
+      "office": "religion",
+      "religion": "christian"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12856514892,
+    "lat": -22.9191293,
+    "lon": -43.2254937,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "45",
+      "addr:postcode": "20550-040",
+      "addr:street": "Rua Almirante Cóchrane",
+      "addr:suburb": "Tijuca",
+      "name": "Bixarada Pet",
+      "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-14:00",
+      "shop": "pet"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12856514894,
+    "lat": -22.9178965,
+    "lon": -43.2244798,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "144",
+      "addr:postcode": "20550-012",
+      "addr:street": "Rua São Francisco Xavier",
+      "addr:suburb": "Maracanã",
+      "amenity": "restaurant",
+      "cuisine": "arab",
+      "name": "Árabe Carioca",
+      "opening_hours": "Mo-Sa 08:00-20:00"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12857836516,
+    "lat": -22.917899,
+    "lon": -43.2241419,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "1146",
+      "addr:postcode": "20270-001",
+      "addr:street": "Rua Mariz e Barros",
+      "addr:suburb": "Maracanã",
+      "amenity": "restaurant",
+      "cuisine": "italian",
+      "name": "Orzo Pasta Bar",
+      "opening_hours": "Mo-Sa 11:30-23:00; Su 12:00-17:00"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12857836517,
+    "lat": -22.9174173,
+    "lon": -43.2236913,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "1086",
+      "addr:postcode": "20270-001",
+      "addr:street": "Rua Mariz e Barros",
+      "addr:suburb": "Maracanã",
+      "amenity": "restaurant",
+      "cuisine": "seafood",
+      "name": "O Peixeiro",
+      "opening_hours": "Tu-Sa 08:00-18:00; Su 08:00-13:00"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12857836520,
+    "lat": -22.9178274,
+    "lon": -43.2245254,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "146",
+      "addr:postcode": "20550-012",
+      "addr:street": "Rua São Francisco Xavier",
+      "addr:suburb": "Tijuca",
+      "amenity": "pharmacy",
+      "healthcare": "pharmacy",
+      "name": "Drogaria Exata",
+      "opening_hours": "Mo-Sa 07:00-23:00; Su 08:00-22:00"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12957899593,
+    "lat": -22.9149383,
+    "lon": -43.2127804,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "112A",
+      "addr:postcode": "20270-133",
+      "addr:street": "Rua do Matoso",
+      "addr:suburb": "Praça da Bandeira",
+      "amenity": "restaurant",
+      "cuisine": "brazilian",
+      "name": "Bar e restaurante Vitória da Conquista",
+      "phone": "+55 21 21475529"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12957899594,
+    "lat": -22.9149893,
+    "lon": -43.2127829,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "112",
+      "addr:postcode": "20270-133",
+      "addr:street": "Rua do Matoso",
+      "addr:suburb": "Praça da Bandeira",
+      "amenity": "restaurant",
+      "cuisine": "brazilian",
+      "name": "Restaurante Gourmet Tiu Juca"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12957988884,
+    "lat": -22.9128853,
+    "lon": -43.213301,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "44",
+      "addr:postcode": "20270-132",
+      "addr:street": "Rua do Matoso",
+      "addr:suburb": "Praça da Bandeira",
+      "amenity": "restaurant",
+      "cuisine": "sandwich",
+      "name": "Fábrica do Pão de Queijo",
+      "phone": "+55 21 995826653"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12957988885,
+    "lat": -22.9129317,
+    "lon": -43.2132962,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "46",
+      "addr:postcode": "20270-133",
+      "addr:street": "Rua do Matoso",
+      "addr:suburb": "Praça da Bandeira",
+      "name": "Prime Fruit",
+      "phone": "+55 21 998239943",
+      "shop": "farm"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13519672003,
+    "lat": -22.9247777,
+    "lon": -43.2248966,
+    "tags": {
+      "amenity": "restaurant",
+      "cuisine": "brazilian",
+      "diet:vegan": "yes",
+      "diet:vegetarian": "yes",
+      "name": "Vegano da Tijuca"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13556484001,
+    "lat": -22.9188993,
+    "lon": -43.2180868,
+    "tags": {
+      "amenity": "restaurant",
+      "name": "Guacamole Taqueria"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14110437901,
+    "lat": -22.9189861,
+    "lon": -43.2139076,
+    "tags": {
+      "addr:housenumber": "6",
+      "addr:street": "Rua Almirante Gavião",
+      "amenity": "cafe",
+      "cuisine": "coffee_shop",
+      "internet_access": "wlan",
+      "name": "Madura Coffee"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14265705376,
+    "lat": -22.9133569,
+    "lon": -43.2130549,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "9",
+      "addr:postcode": "20270-132",
+      "addr:street": "Rua do Matoso",
+      "addr:suburb": "Praça da Bandeira",
+      "amenity": "pub",
+      "cuisine": "barbecue",
+      "name": "Brasa & Malte Boutique Bar",
+      "opening_hours": "Mo-Fr 16:00-00:00; Sa 13:00-00:00; Su 13:00-24:00",
+      "outdoor_seating": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14265732963,
+    "lat": -22.9176012,
+    "lon": -43.2116027,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "170",
+      "addr:street": "Rua Haddock Lobo",
+      "addr:suburb": "Rio Comprido",
+      "amenity": "pub",
+      "name": "Divino",
+      "opening_hours": "09:00-01:00"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14265746631,
+    "lat": -22.9177696,
+    "lon": -43.21196,
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "206",
+      "addr:street": "Rua do Matoso",
+      "addr:suburb": "Tijuca",
+      "amenity": "pub",
+      "food": "yes",
+      "name": "Bar e Lanchonete Bola 7",
+      "opening_hours": "07:00-23:30",
+      "outdoor_seating": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 49857317,
+    "center": {
+      "lat": -22.918407,
+      "lon": -43.2221489
+    },
+    "tags": {
+      "addr:housenumber": "975",
+      "addr:street": "Rua Mariz e Barros",
+      "brand": "Assaí Atacadista",
+      "brand:wikidata": "Q28679415",
+      "name": "Assaí Atacadista",
+      "opening_hours": "Mo-Sa 07:00-22:00; Su,PH 08:00-20:00",
+      "shop": "supermarket",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 67880207,
+    "center": {
+      "lat": -22.9162021,
+      "lon": -43.2210124
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "755",
+      "addr:postcode": "20270-004",
+      "addr:street": "Rua Mariz e Barros",
+      "addr:suburb": "Tijuca",
+      "amenity": "hospital",
+      "healthcare": "hospital",
+      "name": "Hospital Universitário Gafrée e Guinle",
+      "phone": "+55 21 2264 4742",
+      "start_date": "19291101",
+      "website": "https://www.funrio.org.br/hugg/",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "type": "way",
+    "id": 67917652,
+    "center": {
+      "lat": -22.9159103,
+      "lon": -43.2150101
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "333",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Rio Comprido",
+      "amenity": "hospital",
+      "emergency": "yes",
+      "healthcare": "hospital",
+      "name": "Hospital São Vicente de Paulo",
+      "wheelchair": "limited",
+      "wikidata": "Q30299283"
+    }
+  },
+  {
+    "type": "way",
+    "id": 310415108,
+    "center": {
+      "lat": -22.918926,
+      "lon": -43.2175013
+    },
+    "tags": {
+      "brand": "Pão de Açúcar",
+      "brand:wikidata": "Q3411543",
+      "building": "commercial",
+      "height": "6.5",
+      "name": "Pão de Açúcar",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "way",
+    "id": 428738600,
+    "center": {
+      "lat": -22.9158947,
+      "lon": -43.2093256
+    },
+    "tags": {
+      "amenity": "fuel",
+      "brand": "Shell",
+      "brand:wikidata": "Q110716465",
+      "name": "Shell"
+    }
+  },
+  {
+    "type": "way",
+    "id": 428738602,
+    "center": {
+      "lat": -22.9155075,
+      "lon": -43.2085393
+    },
+    "tags": {
+      "addr:street": "Rua João Paulo I",
+      "amenity": "vehicle_inspection",
+      "building": "public",
+      "covered": "yes",
+      "layer": "1",
+      "name": "Detran Haddock Lobo",
+      "office": "government"
+    }
+  },
+  {
+    "type": "way",
+    "id": 428738603,
+    "center": {
+      "lat": -22.9152295,
+      "lon": -43.2080921
+    },
+    "tags": {
+      "brand": "Chevrolet",
+      "brand:wikidata": "Q29570",
+      "building": "commercial",
+      "name": "Sabenauto",
+      "phone": "+55 21 25021020",
+      "shop": "car",
+      "website": "https://sabenautochevrolet.com.br/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 428738604,
+    "center": {
+      "lat": -22.9146686,
+      "lon": -43.2084043
+    },
+    "tags": {
+      "brand": "Chevrolet",
+      "brand:wikidata": "Q29570",
+      "building": "commercial",
+      "name": "Chevrolet",
+      "shop": "car"
+    }
+  },
+  {
+    "type": "way",
+    "id": 453435500,
+    "center": {
+      "lat": -22.92283,
+      "lon": -43.2228946
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Conde de Bonfim",
+      "amenity": "bank",
+      "atm": "yes",
+      "brand": "Itaú Unibanco",
+      "brand:wikidata": "Q1424293",
+      "building": "yes",
+      "drive_through": "no",
+      "name": "Itaú"
+    }
+  },
+  {
+    "type": "way",
+    "id": 498394533,
+    "center": {
+      "lat": -22.921279,
+      "lon": -43.2182777
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housename": "Edifício Rubens Luiz",
+      "addr:housenumber": "379",
+      "addr:postcode": "20260141",
+      "addr:street": "Rua Haddock Lobo",
+      "addr:suburb": "Tijuca",
+      "building": "garage",
+      "building:levels": "8",
+      "height": "29.1",
+      "name": "Festa Mania",
+      "shop": "variety_store"
+    }
+  },
+  {
+    "type": "way",
+    "id": 831440203,
+    "center": {
+      "lat": -22.9267986,
+      "lon": -43.2116712
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "62",
+      "addr:street": "Estrada do Sumaré",
+      "addr:suburb": "Rio Comprido",
+      "building": "yes",
+      "name": "Seminário Arquidiocesano de São José",
+      "office": "educational_institution",
+      "wheelchair": "yes",
+      "wikidata": "Q10369937",
+      "wikipedia": "pt:Seminário São José"
+    }
+  },
+  {
+    "type": "way",
+    "id": 841995752,
+    "center": {
+      "lat": -22.9192959,
+      "lon": -43.2092642
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "333",
+      "addr:street": "Avenida Paulo de Frontin",
+      "addr:suburb": "Rio Comprido",
+      "name": "Polo Têxtil",
+      "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-13:00",
+      "shop": "mall",
+      "website": "https://polo-textil.com.br/",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 991554937,
+    "center": {
+      "lat": -22.9314952,
+      "lon": -43.2101108
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "876",
+      "addr:postcode": "20261-243",
+      "addr:street": "Avenida Paulo de Frontin",
+      "addr:suburb": "Rio Comprido",
+      "building": "yes",
+      "healthcare": "yes",
+      "name": "Diretoria Geral de Saude - CBMERJ"
+    }
+  },
+  {
+    "type": "way",
+    "id": 996517043,
+    "center": {
+      "lat": -22.931402,
+      "lon": -43.2096609
+    },
+    "tags": {
+      "amenity": "hospital",
+      "check_date": "2026-03-28",
+      "healthcare": "hospital",
+      "name": "Complexo de Saúde do CBMERJ"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1009161144,
+    "center": {
+      "lat": -22.9309739,
+      "lon": -43.2101091
+    },
+    "tags": {
+      "building": "yes",
+      "name": "Lavanderia do HCAP",
+      "shop": "laundry"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1009161146,
+    "center": {
+      "lat": -22.9310378,
+      "lon": -43.2098393
+    },
+    "tags": {
+      "amenity": "dentist",
+      "building": "yes",
+      "healthcare": "dentist",
+      "name": "4ª Odontoclínica Militar Ten Cel Grey Caetano Coimbra"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1051322854,
+    "center": {
+      "lat": -22.9159488,
+      "lon": -43.2103619
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "204",
+      "addr:postcode": "20260-011",
+      "addr:street": "Avenida Paulo de Frontin",
+      "addr:suburb": "Rio Comprido",
+      "amenity": "fuel",
+      "brand": "BR",
+      "name": "Posto Boa Parada"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1051329859,
+    "center": {
+      "lat": -22.9244903,
+      "lon": -43.2102018
+    },
+    "tags": {
+      "addr:street": "Rua do Bispo",
+      "addr:suburb": "Rio Comprido",
+      "building": "yes",
+      "name": "RC Shopping Mix",
+      "shop": "mall"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1051332557,
+    "center": {
+      "lat": -22.9258863,
+      "lon": -43.2056789
+    },
+    "tags": {
+      "addr:street": "Rua da Estrela",
+      "alt_name": "Hospital do Amparo Feminino",
+      "amenity": "hospital",
+      "healthcare": "hospital",
+      "name": "Hospital Alemão do Amparo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1051333058,
+    "center": {
+      "lat": -22.9205142,
+      "lon": -43.209624
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "361",
+      "addr:postcode": "20261-190",
+      "addr:street": "Avenida Paulo de Frontin",
+      "addr:suburb": "Rio Comprido",
+      "amenity": "fuel",
+      "brand": "Ipiranga",
+      "fuel:diesel": "yes",
+      "fuel:ethanol": "yes",
+      "fuel:gasoline": "yes",
+      "name": "Posto Sol da Manhã"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1051339012,
+    "center": {
+      "lat": -22.9221591,
+      "lon": -43.2211321
+    },
+    "tags": {
+      "building": "yes",
+      "height": "17.2",
+      "name": "Mundial",
+      "shop": "supermarket",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1051363101,
+    "center": {
+      "lat": -22.921414,
+      "lon": -43.2208544
+    },
+    "tags": {
+      "amenity": "fuel",
+      "brand": "Shell",
+      "brand:wikidata": "Q110716465",
+      "brand:wikipedia": "en:Royal Dutch Shell",
+      "name": "Shell"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1051373347,
+    "center": {
+      "lat": -22.9188512,
+      "lon": -43.2193728
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "123",
+      "addr:postcode": "20270-230",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Tijuca",
+      "amenity": "fast_food",
+      "brand": "McDonald's",
+      "brand:wikidata": "Q38076",
+      "compressed_air": "no",
+      "cuisine": "burger",
+      "drive_through": "yes",
+      "name": "McDonald's",
+      "takeaway": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1053186460,
+    "center": {
+      "lat": -22.9245765,
+      "lon": -43.2245385
+    },
+    "tags": {
+      "amenity": "restaurant",
+      "building": "yes",
+      "building:levels": "2",
+      "name": "Conde Gourmet"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1053186461,
+    "center": {
+      "lat": -22.9247363,
+      "lon": -43.2239874
+    },
+    "tags": {
+      "amenity": "bank",
+      "brand": "Banco do Brasil",
+      "brand:wikidata": "Q610817",
+      "brand:wikipedia": "en:Banco do Brasil",
+      "building": "yes",
+      "name": "Banco do Brasil"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1077609182,
+    "center": {
+      "lat": -22.9241826,
+      "lon": -43.2110598
+    },
+    "tags": {
+      "amenity": "hospital",
+      "healthcare": "hospital",
+      "name": "Casa de Portugal"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1080497011,
+    "center": {
+      "lat": -22.9243632,
+      "lon": -43.2104323
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "18",
+      "addr:postcode": "20261-064",
+      "addr:street": "Rua do Bispo",
+      "addr:suburb": "Rio Comprido",
+      "amenity": "hospital",
+      "healthcare": "hospital",
+      "name": "Hospital Casa | Hospital de Câncer",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1082965638,
+    "center": {
+      "lat": -22.9208859,
+      "lon": -43.2199277
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "414",
+      "addr:postcode": "20260142",
+      "addr:state": "RJ",
+      "addr:street": "Rua Haddock Lobo",
+      "addr:suburb": "Tijuca",
+      "amenity": "restaurant",
+      "building": "service",
+      "building:levels": "2",
+      "cuisine": "pizza;burger;brazilian;chinese;fish_and_chips",
+      "height": "12.1",
+      "name": "Diparmo",
+      "phone": "+55 21 3439 7600",
+      "source": "IPP"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1083520803,
+    "center": {
+      "lat": -22.9248865,
+      "lon": -43.2098102
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "3",
+      "addr:street": "Rua do Bispo",
+      "addr:suburb": "Rio Comprido",
+      "amenity": "dentist",
+      "building": "yes",
+      "healthcare": "dentist",
+      "name": "Diga X"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1083534329,
+    "center": {
+      "lat": -22.9201314,
+      "lon": -43.2149588
+    },
+    "tags": {
+      "brand": "Hyundai",
+      "brand:wikidata": "Q55931",
+      "building": "yes",
+      "name": "Hyundai HMB Caoa",
+      "shop": "car"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1155941622,
+    "center": {
+      "lat": -22.9232862,
+      "lon": -43.2090331
+    },
+    "tags": {
+      "amenity": "restaurant",
+      "building": "yes",
+      "cuisine": "coffee_shop;cake;chocolate",
+      "name": "Padaria Vera Cruz"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1161118906,
+    "center": {
+      "lat": -22.9184576,
+      "lon": -43.2173359
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:street": "Rua Doutor Satamini",
+      "addr:suburb": "Tijuca",
+      "amenity": "pub",
+      "building": "yes",
+      "name": "Conversa Fora - Na Brasa"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1181898874,
+    "center": {
+      "lat": -22.9211624,
+      "lon": -43.2121375
+    },
+    "tags": {
+      "amenity": "hospital",
+      "healthcare": "hospital",
+      "landuse": "military",
+      "name": "Hospital Central da Aeronáutica"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1278682223,
+    "center": {
+      "lat": -22.9206359,
+      "lon": -43.2176295
+    },
+    "tags": {
+      "addr:city": "Rio de Janeiro",
+      "addr:housenumber": "346",
+      "addr:postcode": "20260142",
+      "addr:street": "Rua Haddock Lobo",
+      "addr:suburb": "Tijuca",
+      "amenity": "restaurant",
+      "building": "yes",
+      "cuisine": "barbecue",
+      "layer": "-1",
+      "name": "Columbia Na Brasa"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1278682895,
+    "center": {
+      "lat": -22.9204486,
+      "lon": -43.2177368
+    },
+    "tags": {
+      "addr:housenumber": "13",
+      "addr:street": "Rua Afonso Pena",
+      "addr:suburb": "Tijuca",
+      "amenity": "restaurant",
+      "building": "yes",
+      "name": "Restaurante China Town"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1302876827,
+    "center": {
+      "lat": -22.9250961,
+      "lon": -43.2112116
+    },
+    "tags": {
+      "amenity": "pub",
+      "building": "yes",
+      "name": "Bar do Bispo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1434860297,
+    "center": {
+      "lat": -22.928866,
+      "lon": -43.2062465
+    },
+    "tags": {
+      "barrier": "fence",
+      "name": "Central Rádio Rio",
+      "office": "telecommunication",
+      "operator": "Oi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1469479332,
+    "center": {
+      "lat": -22.9227287,
+      "lon": -43.2254952
+    },
+    "tags": {
+      "addr:housenumber": "74/78",
+      "addr:street": "Rua Marquês de Valença",
+      "addr:suburb": "Tijuca",
+      "amenity": "restaurant",
+      "name": "La Mole"
+    }
+  }
+]
