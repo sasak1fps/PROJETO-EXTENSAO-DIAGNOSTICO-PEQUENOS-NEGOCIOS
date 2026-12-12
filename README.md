@@ -31,3 +31,22 @@ Este projeto investiga a presença digital e os principais desafios de pequenos 
 1. Instale as dependências em Python 3.x:
    ```bash
    pip install pandas requests matplotlib streamlit
+2.Para atualizar os dados do OpenStreetMap (opcional, pois o CSV já está incluído):
+
+Bash
+python levantar_negocios_osm.py
+
+3.Para recalcular o índice e gerar os gráficos (se necessário):
+
+Bash
+python indice_maturidade_digital.py
+
+4.Para abrir o dashboard interativo:
+
+Bash
+streamlit run dashboard_streamlit.py
+
+5.Privacidade e Limitações (LGPD)
+Dados de identificação pessoal não são publicados na base analítica (resultado_indice_anonimo.csv utiliza códigos N01 a N50).
+
+A pesquisa primária corresponde a uma amostra por conveniência de 50 estabelecimentos, e a base do OSM possui cobertura colaborativa parcial e inclui bordas de bairros vizinhos no raio de 1.200 m.
